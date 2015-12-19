@@ -1,9 +1,9 @@
 ## API in _Client_ for _UserInterface_
 
 * void createSocket()
-  1. brief: create socket and connect to server
-  2. para: none
-  3. return: none
+  * brief: create socket and connect to server
+  * para: none
+  * return: none
 
 * boolean login(String name, String password)
   1. brief: login to exist account
