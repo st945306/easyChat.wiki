@@ -1,6 +1,6 @@
 ## API in _Client_ for _UserInterface_
 
-* void createSocket()
+* void createSocket() *
 1. brief: create socket and connect to server
 2. para: none
 3. return: none
