@@ -20,3 +20,4 @@
   * para: user's name you want to check
   * return: 1 if the user is online, 2 if the user is offline, 3 if the user does not exist
 
+### **DO NOT** use method that is not above!
