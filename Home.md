@@ -4,6 +4,7 @@
   * brief: create socket and connect to server
   * para: none
   * return: none
+
 * boolean login(String name, String password)
   * brief: login to exist account
   * para: user's name and password
