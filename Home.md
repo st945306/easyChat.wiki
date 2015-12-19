@@ -6,11 +6,11 @@
   * return: none
 
 * boolean login(String name, String password)
-  1. brief: login to exist account
-  2. para: user's name and password
-  3. return: true if successfully logged in, false otherwise
+  * brief: login to exist account
+  * para: user's name and password
+  * return: true if successfully logged in, false otherwise
 
 * boolean register(String name, String password)
-  1. brief: register a new account
-  2. para: user's name and password
-  3. return: true if successfully registered, false otherwise
+  * brief: register a new account
+  * para: user's name and password
+  * return: true if successfully registered, false otherwise
