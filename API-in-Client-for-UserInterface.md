@@ -1,4 +1,4 @@
-#### **DO NOT** use method that is not in the list or you will GG <del>ininder</del>!
+#### **DO NOT** use method that is not listed or you will GG <del>ininder</del>!
 
 * void createSocket()
   * brief: create socket and connect to server
