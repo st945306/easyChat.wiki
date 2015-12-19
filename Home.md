@@ -1,3 +1,3 @@
-# Some useful function in class __Cleint for class __UserInterface
+# Some useful function in class _Client_ for class _UserInterface_
 
 * 
