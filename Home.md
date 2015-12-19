@@ -1,7 +1,16 @@
-## API in class _Client_ for class _UserInterface_
+## API in _Client_ for _UserInterface_
 
-* createSocket()
+* void createSocket()
+1. brief: create socket and connect to server
+2. para: none
+3. return: none
 
-1. test1
-2. test2
-3. test3
+* boolean login(String name, String password)
+1. brief: login to exist account
+2. para: user's name and password
+3. return: true if successfully logged in, false otherwise
+
+* boolean register(String name, String password)
+1. brief: register a new account
+2. para: user's name and password
+3. return: true if successfully registered, false otherwise
