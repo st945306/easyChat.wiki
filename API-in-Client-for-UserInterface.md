@@ -17,5 +17,15 @@
 
 * int checkOnline(String targetName)
   * brief: check if a user is online
-  * para: user's name you want to check
+  * para: name of the user you want to check
   * return: 1 if the user is online, 2 if the user is offline, 3 if the user does not exist
+
+* boolean selectTarget(String targetName)
+  * brief: select a target to chat with
+  * para: name of the user you want to chat to
+  * return: true if the user exist, false if the user does not exist
+
+
+
+
+
