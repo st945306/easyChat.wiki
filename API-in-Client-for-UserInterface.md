@@ -25,7 +25,13 @@
   * para: name of the user you want to chat to
   * return: true if the user exist, false if the user does not exist
 
+* void send(String message)
+  * brief: send message to the selected target
+  * para: message to send
+  * return: none
 
-
-
+* String receive()
+  * brief: **non-blockingly** receive all new messages from target
+  * para: none
+  * return: messages or empty string if there's no new message
 
