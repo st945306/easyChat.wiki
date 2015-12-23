@@ -15,6 +15,11 @@
   * para: user's name and password
   * return: true if successfully registered, false otherwise
 
+* void createFileSocket()
+  * brief: create file socket
+  * para: none
+  * return: none
+
 * int checkOnline(String targetName)
   * brief: check if a user is online
   * para: name of the user you want to check
