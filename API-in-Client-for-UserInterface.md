@@ -40,3 +40,16 @@
   * para: none
   * return: messages or empty string if there's no new message
 
+
+
+
+
+
+
+
+
+* void logout()
+  * brief: logout
+  * para: none
+  * return: none
+
