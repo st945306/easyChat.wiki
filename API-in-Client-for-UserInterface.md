@@ -1,22 +1,22 @@
 #### **DO NOT** use method that is not listed or you will GG <del>ininder</del>!
 
 * void createSocket()
-  * brief: create socket and connect to server
+  * brief: create socket and connect to server. must be called
   * para: none
   * return: none
 
 * boolean login(String name, String password)
-  * brief: login to exist account
+  * brief: login to exist account. one of login() or register() must be called
   * para: user's name and password
   * return: true if successfully logged in, false otherwise
 
 * boolean register(String name, String password)
-  * brief: register a new account
+  * brief: register a new account. one of login() or register() must be called
   * para: user's name and password
   * return: true if successfully registered, false otherwise
 
 * void createFileSocket()
-  * brief: create file socket
+  * brief: create file socket. must be called
   * para: none
   * return: none
 
@@ -25,10 +25,20 @@
   * para: name of the user you want to check
   * return: 1 if the user is online, 2 if the user is offline, 3 if the user does not exist
 
+* boolean createChatRoom(String chatRoomName)
+  * brief: create a chat room with chatRoomName
+  * para: name of the chat room
+  * return: true if chat room create successfully
+
 * boolean selectTarget(String targetName)
-  * brief: select a target to chat with
+  * brief: select a target to chat with. one of enterChatRoom or selectTarget() must be called
   * para: name of the user you want to chat to
   * return: true if the user exist, false if the user does not exist
+
+* boolean enterChatRoom(String chatRoomName)
+  * brief: enter a chat room. one of enterChatRoom or selectTarget() must be called
+  * para: chat room name you want to enter
+  * return: true if enter successfully
 
 * void send(String message)
   * brief: send message to the selected target
