@@ -50,11 +50,15 @@
   * para: none
   * return: messages or empty string if there's no new message
 
+* void sendFile(String fileName)
+  * brief: send file to the selected target
+  * para: file to send
+  * return: none
 
-
-
-
-
+* void receiveFile()
+  * brief: **non-blockingly** receive the new file from target. write file to local directory automatically.
+  * para: none
+  * return: none
 
 
 
