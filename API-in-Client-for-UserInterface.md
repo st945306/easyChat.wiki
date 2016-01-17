@@ -31,14 +31,19 @@
   * return: true if chat room create successfully
 
 * boolean selectTarget(String targetName)
-  * brief: select a target to chat with. one of enterChatRoom or selectTarget() must be called
+  * brief: select a target to chat with. one of enterChatRoom() or selectTarget() must be called
   * para: name of the user you want to chat to
   * return: true if the user exist, false if the user does not exist
 
 * boolean enterChatRoom(String chatRoomName)
-  * brief: enter a chat room. one of enterChatRoom or selectTarget() must be called
+  * brief: enter a chat room. one of enterChatRoom() or selectTarget() must be called
   * para: chat room name you want to enter
   * return: true if enter successfully
+
+* String[] getChatRoomMember()
+  * brief: get the name list of members in the chat room. must be called after enterChatRoom() is called
+  * para: none
+  * return: a String array as name list
 
 * void send(String message)
   * brief: send message to the selected target
@@ -55,10 +60,10 @@
   * para: file to send
   * return: none
 
-* void receiveFile()
-  * brief: **non-blockingly** receive the new file from target. write file to local directory automatically.
+* boolean receiveFile()
+  * brief: **non-blockingly** receive the new file from target. write file to local directory automatically
   * para: none
-  * return: none
+  * return: true if a file is received. false otherwise
 
 
 
