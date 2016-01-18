@@ -65,10 +65,19 @@
   * para: none
   * return: true if a file is received. false otherwise
 
+* void store(String his)
+  * brief: store history. must be called after enterChatRoom() or selectTarget(), and before the next selectTarget() or logout()
+  * para: a String as history
+  * return: none
+
+* String restore()
+  * brief: restore history. must be called after enterChatRoom() or selectTarget()
+  * para: none
+  * return: a String as history
+
 
 
 * void logout()
   * brief: logout
   * para: none
   * return: none
-
