@@ -73,7 +73,7 @@
 * String restore()
   * brief: restore history. must be called after enterChatRoom() or selectTarget()
   * para: none
-  * return: a String as history
+  * return: a String as history. empty String if there's no history
 
 
 
